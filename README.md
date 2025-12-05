@@ -3,6 +3,10 @@
 This project is an end-to-end **Amazon E-Commerce Sales Analysis Dashboard** built using **Power BI**, based on thousands of order records from the *Amazon Sale Report* dataset.  
 The dashboard visually represents business KPIs, sales patterns, geographic performance, and operational insights for decision-making.
 
+<img width="966" height="498" alt="Screenshot 2025-12-05 160855" src="https://github.com/user-attachments/assets/f4bd76db-52bd-4fe7-b959-8e2f60e1088a" />
+
+
+
 ---
 
 ## 📦 Dataset Overview (Amazon Sale Report)
