@@ -1,4 +1,8 @@
 # 📊 Amazon Sales Dashboard (Power BI)
+## 🌐 Live Demo  
+[Click here to view the project](https://app.powerbi.com/view?r=eyJrIjoiNWRmYzMwOGYtNzJhZi00YTljLWE1Y2ItMTUwZDFiZWUzYjE4IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D)
+
+
 
 This project is an end-to-end **Amazon E-Commerce Sales Analysis Dashboard** built using **Power BI**, based on thousands of order records from the *Amazon Sale Report* dataset.  
 The dashboard visually represents business KPIs, sales patterns, geographic performance, and operational insights for decision-making.
